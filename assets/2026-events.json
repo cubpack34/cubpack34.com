@@ -64,13 +64,6 @@
         "expiry": "2027-07-30T00:00:00.000Z"
     },
     {
-        "title": "Wreaths Across America",
-        "subtitle": "December TBD, 2026",
-        "link": "/events/2026-wreaths-across-america",
-        "image": "/images/events/logo-wreaths-across-america.webp",
-        "expiry": "2027-07-30T00:00:00.000Z"
-    },
-    {
         "title": "Pack Hike",
         "subtitle": "December 13, 2026",
         "link": "/events/2026-december-hike",
@@ -82,6 +75,13 @@
         "subtitle": "December 18, 2026",
         "link": "/events/2026-holiday-party",
         "image": "/images/events/logo-holiday-party.webp",
+        "expiry": "2027-07-30T00:00:00.000Z"
+    },
+    {
+        "title": "Wreaths Across America",
+        "subtitle": "December 19, 2026",
+        "link": "/events/2026-wreaths-across-america",
+        "image": "/images/events/logo-wreaths-across-america.webp",
         "expiry": "2027-07-30T00:00:00.000Z"
     },
     {
@@ -100,8 +100,8 @@
     },
     {
         "title": "Pinewood Derby",
-        "link": "",
         "subtitle": "January 30, 2027",
+        "link": "/events/2027-pinewood-derby",
         "image": "/images/events/logo-pinewood-derby.webp",
         "expiry": "2027-07-30T00:00:00.000Z"
     },
