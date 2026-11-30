@@ -1,7 +1,7 @@
 +++
 date = '2026-07-27T17:31:27-04:00'
 draft = false
-title = '2026 Holiday Movie Night'
+title = '2026 Holiday Party'
 +++
 
 <img src="/images/events/logo-holiday-party.webp" style="max-width: 400px; height: auto;">
