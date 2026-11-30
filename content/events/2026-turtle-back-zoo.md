@@ -9,7 +9,7 @@ title = '2026 Turtle Back Zoo'
 ## Details
 
 **When**: December 20, 2026 at 7pm<br />
-**Where**: Savannah Cafe at Turtle Back Zoo<br />
+**Where**: Savannah Cafe at Turtle Back Zoo<br /><br />
 Join us to have smores together. Feel free to enter the zoo early to enjoy more time.
 
 Admission is free but the zoo is asking for donations of non-perishable food or unopened toys if you are able.
