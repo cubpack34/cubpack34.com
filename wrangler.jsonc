@@ -1,5 +1,5 @@
 {
-    "compatibility_date": "2025-07-20",
+    "compatibility_date": "2026-12-18",
     "assets": {
         "directory": "./public",
         "html_handling": "auto-trailing-slash",
